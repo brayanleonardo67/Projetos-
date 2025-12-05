@@ -1,0 +1,60 @@
+body{
+    background-color: #2e2e2e;
+}
+
+img{
+    margin-top: 25px;
+    height: 300px;
+    border-radius: 50%;
+}
+
+.folha{
+    display: flex;
+    position: absolute;
+    left: 5%;
+    top: 5%;
+    height: 1000px;
+    width: 90%;
+    background-color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.left{
+    width: 35%;
+    color: #fff;
+    background-color: #000000;
+}
+
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: #a2e2ff;
+    margin-left: 12px;
+    margin-top: 5px;
+}
+
+.info{
+    margin-left: 15px;
+}
+
+.right{
+    margin-top: 50px;
+    margin-left: 30px;
+    background-color: #fff;
+    color: #000000;
+}
+
+.nome-contatos{
+    display: flex;
+
+    & h1{
+        font-size: 40px;
+        width: 350px;
+    }
+
+    & ul{
+        list-style: none;
+    }
+}
